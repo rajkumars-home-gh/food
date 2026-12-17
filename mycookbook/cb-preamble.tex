@@ -122,6 +122,7 @@ Ligatures=TeX]                          % Otherwise, don't get -- converted to e
 \NewDocumentCommand \FontChapterLabel   {}{\rmfamily\fontsize{14.4}{18}\selectfont}
 \NewDocumentCommand \FontChapterTitle   {}{\MyScriptFont\fontsize{40}{48}\selectfont}
 \NewDocumentCommand \FontRecipeName     {}{\MyScriptFont\fontsize{24}{29}\selectfont}
+\NewDocumentCommand \FontRecipeSubName  {}{\rmfamily\itshape\fontsize{13}{16}\selectfont}
 \NewDocumentCommand \FontLettrineText   {}{\rmfamily\scshape}	% consider adding \sbseries
 \NewDocumentCommand \FontTitleColorBox  {}{\rmfamily\Large\bfseries}
 \NewDocumentCommand \FontTitlepageTitle {}{\MyScriptFont\fontsize{40}{48}\selectfont}
@@ -353,6 +354,9 @@ footskip=40pt}                    % default seems to be 27pt
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%   SECTION 5 - RECIPE ENVIRONMENTS AND COMMANDS %%%%%%%%%%%%%%%%
 
+\usepackage{xstring}	% used by \RecipeNameAndYield to split a trailing "(...)" qualifier
+						% off of the recipe name onto its own (smaller) line
+
 %************ SECTION 5A - RECIPE NAME AND YIELD *******************************************
 \pgfkeys{
 	/RecipeNameAndYield/.is family, /RecipeNameAndYield,
@@ -384,7 +388,28 @@ footskip=40pt}                    % default seems to be 27pt
 	% Add a bookmark (only adds bookmark if hyperref is active):
 	\ifnum\NoIndexName=1 \RecipeBookmark{\IdxA}\else\RecipeBookmark{\RecipeName}\fi
 	\begin{center}%
-		{\FontRecipeName{\RecipeName}}\par%
+		% If the Name has a trailing " (qualifier)", split it off onto its own
+		% smaller line instead of running it into the main heading. Only do
+		% this when the qualifier is truly trailing (Name ends in ")"), so a
+		% parenthetical in the middle of a name (e.g. "Sukka (Dry Roast)
+		% Curry") is left as a single line instead of losing the text after it:
+		\IfEndWith{\RecipeName}{)}%
+			{%
+			\IfSubStr{\RecipeName}{ (}%
+				{%
+				\StrBefore{\RecipeName}{ (}[\RecipeMainName]%
+				\StrBetween{\RecipeName}{(}{)}[\RecipeSubName]%
+				{\FontRecipeName\RecipeMainName}\par%
+				\smallskip
+				{\FontRecipeSubName\RecipeSubName}\par%
+				}%
+				{%
+				{\FontRecipeName\RecipeName}\par%
+				}%
+			}%
+			{%
+			{\FontRecipeName\RecipeName}\par%
+			}%
 		\ifx\Equipment\empty\relax\else {\textit{\Equipment}} \fi%
 		\ifx\Cuisine\empty\relax\else {\textbf{\Cuisine}} \fi%
 		\ifx\RecipeYield\empty\relax\else {\textit{\RecipeYield}}\par \fi%

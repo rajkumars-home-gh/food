@@ -389,14 +389,23 @@ footskip=40pt}                    % default seems to be 27pt
 	\ifnum\NoIndexName=1 \RecipeBookmark{\IdxA}\else\RecipeBookmark{\RecipeName}\fi
 	\begin{center}%
 		% If the Name has a trailing " (qualifier)", split it off onto its own
-		% smaller line instead of running it into the main heading:
-		\IfSubStr{\RecipeName}{ (}%
+		% smaller line instead of running it into the main heading. Only do
+		% this when the qualifier is truly trailing (Name ends in ")"), so a
+		% parenthetical in the middle of a name (e.g. "Sukka (Dry Roast)
+		% Curry") is left as a single line instead of losing the text after it:
+		\IfEndWith{\RecipeName}{)}%
 			{%
-			\StrBefore{\RecipeName}{ (}[\RecipeMainName]%
-			\StrBetween{\RecipeName}{(}{)}[\RecipeSubName]%
-			{\FontRecipeName\RecipeMainName}\par%
-			\smallskip
-			{\FontRecipeSubName\RecipeSubName}\par%
+			\IfSubStr{\RecipeName}{ (}%
+				{%
+				\StrBefore{\RecipeName}{ (}[\RecipeMainName]%
+				\StrBetween{\RecipeName}{(}{)}[\RecipeSubName]%
+				{\FontRecipeName\RecipeMainName}\par%
+				\smallskip
+				{\FontRecipeSubName\RecipeSubName}\par%
+				}%
+				{%
+				{\FontRecipeName\RecipeName}\par%
+				}%
 			}%
 			{%
 			{\FontRecipeName\RecipeName}\par%
