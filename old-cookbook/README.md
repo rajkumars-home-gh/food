@@ -13,11 +13,21 @@
 
 ## Building
 
-Copy `makeoldcookbook.tex`, `tex/` and `img/` into your cookbook folder, then run the same steps as for the new book:
+This folder is self-contained (its own `cb-preamble.tex`, `fonts/`, `img/`, `tex/`) — no
+copying into another folder needed. From inside `old-cookbook/`:
 
-    xelatex makeoldcookbook
+    xelatex -interaction=nonstopmode makeoldcookbook.tex
     makeindex -s cb-idxstyle.ist makeoldcookbook.idx
-    xelatex makeoldcookbook
+    xelatex -interaction=nonstopmode makeoldcookbook.tex
+
+Use `xelatex`, not `lualatex` — both work equivalently on this project (both were tested:
+0 errors, same rendering, only a couple of pages' difference from minor line-wrap/kerning
+variance between the two engines), but `xelatex` is what's used for the committed PDF, so
+stick with it to avoid spurious diffs in `makeoldcookbook.pdf` on every rebuild.
+
+A clean build should finish with **zero** `!`-prefixed errors (`grep -c "^!" makeoldcookbook.log`)
+and no `img/oc-*` file reported missing/unloadable. Fonts (Cardo, Mali, Lato) are bundled in
+`fonts/` and loaded directly from there — no system font install required.
 
 ## Regenerating from source (optional)
 
