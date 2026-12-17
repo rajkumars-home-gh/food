@@ -1,0 +1,353 @@
+chapter: Snacks
+file: oc-chapterSnacks
+intro: Savouries, the crisp fried snacks served with tea or packed in tins for festivals. Many are pressed through a murukku press (a "murukku shooter"), a brass or steel cylinder with interchangeable plates, sold at Indian grocery stores. Keep fried snacks in airtight containers so they stay crisp.
+
+# Bajji (Vegetable Fritters)
+yield: about 22 bajjis
+equipment: Deep pan for frying
+? "Pajjies" corrected to bajjis.
+## Batter
+1 cup gram flour (besan)
+1 Tbsp rice flour
+1/2 tsp chilli powder
+1/8 tsp asafoetida powder
+1/2 tsp salt
+1/16 tsp baking soda (a pinch)
+1 cup water
+>>
+Combine the batter ingredients.
+## Frying
+3 medium onions
+2 cups vegetable oil
+>>
+Cut the onions into thin rounds.
+Heat the oil. Dip each slice in the batter and deep-fry until golden brown.
+opt: Use potato, green banana, plantain, eggplant, unripe tomato, apple, spinach leaves, small cauliflower florets or zucchini instead of onion.
+
+# Bonda (Spiced Potato Fritters)
+yield: about 22 bondas
+equipment: Deep pan for frying
+## Batter
+1 cup gram flour (besan)
+3/4 cup water
+1/16 tsp baking soda (a pinch)
+1/4 tsp salt
+>>
+Combine the batter ingredients.
+## Filling
+10 small potatoes
+3 Tbsp vegetable oil
+1/2 tsp urad dhal
+1 1/4 tsp mustard seeds
+1/2 tsp ginger, chopped
+2 green chillies, chopped
+2 onions, chopped
+3/4 tsp salt
+vegetable oil, for deep frying
+>>
+Boil the potatoes until soft. Peel and cut into small cubes.
+Fry the urad dhal and mustard seeds in 3 Tbsp oil over medium heat. When the dhal is golden, add the ginger, chillies and onion.
+When the onion is golden brown, add the potatoes and salt. Stir for 3 minutes and remove from the heat.
+Shape the potato mixture into lime-sized balls. Dip in the batter and deep-fry until golden brown.
+
+# Uppu Cheedai (Crisp Rice-Flour Balls)
+yield: about 2 cups
+equipment: Deep pan for frying
+? Added a safety tip: cheedai can burst in hot oil.
+1 cup rice flour
+3 tsp urad dhal flour
+1/2 cup water
+3 tsp shredded coconut
+1/2 tsp salt
+1/8 tsp asafoetida powder
+1/2 tsp cumin seeds
+1 1/2 cups vegetable oil
+>>
+Dry-roast the rice flour and urad dhal flour separately over medium heat until fragrant but not colored. Let cool.
+Mix with the water, coconut, salt, asafoetida and cumin to make a dough.
+Roll into marble-sized balls. Deep-fry many at a time until golden brown, and remove with a slotted spoon.
+tip: Cheedai can burst in hot oil. Roll each ball smooth with no cracks, prick each one with a needle, and fry over medium heat, standing back from the pan.
+
+# Quick Cheedai (Semolina and Rice-Flour Balls)
+yield: about 2 cups
+equipment: Deep pan for frying
+? "1 c. rice" read as rice flour, since raw rice cannot be made into a dough.
+? No liquid was listed; added "water as needed (about 1/2 cup)".
+1 cup rice flour
+1/3 cup cream of wheat
+1/3 cup Bisquick mix
+1/4 cup shredded coconut
+1/2 tsp butter
+1/8 tsp asafoetida powder
+1/4 tsp cumin seeds
+1/4 tsp sesame seeds
+water as needed (about 1/2 cup)
+3/4 cup vegetable oil
+>>
+Combine everything except the oil, adding water gradually to make a firm dough.
+Roll into marble-sized balls and deep-fry until golden brown.
+tip: As with all cheedai, make the balls smooth and prick them so they do not burst in the oil.
+
+# Kara Boondi (Crisp Spiced Gram-Flour Pearls)
+yield: about 2 cups
+equipment: Murukku press base with a medium-holed plate (or a large perforated spoon)
+? The list said "1 c. rice flour" and "1 tsp rice flour"; boondi is made from gram flour, so the first was read as gram flour. Please check.
+1 cup gram flour (besan)
+1 tsp rice flour
+1/2 tsp salt
+1 cup water
+vegetable oil, for frying
+1/4 tsp chilli powder
+>>
+Mix the flours, salt and water to a batter.
+Heat the oil over medium heat. Hold the perforated plate over the oil and pour the batter through, moving it so the drops land in different places. They form small round pearls.
+Turn them with a slotted spoon, remove when crisp, drain, and toss with the chilli powder.
+opt: Stir kara boondi into seasoned yogurt for a quick boondi raita.
+
+# Kara Sev (Spiced Gram-Flour Sticks)
+yield: about 3 cups
+equipment: Murukku press with a medium-holed plate
+2 Tbsp vegetable oil
+1 cup gram flour (besan)
+2 Tbsp rice flour
+1/4 tsp ground black pepper
+1/4 tsp garlic powder
+1/4 tsp chilli powder
+3/4 tsp salt
+1/2 cup water
+2 cups vegetable oil, for frying
+>>
+Heat 2 Tbsp oil and mix it with the flours, spices, salt and water to make a dough.
+Fill the press with dough. Heat the frying oil.
+Holding the press above the oil, press out straight sticks about 5 inches long (or as long as will fit). Do not let them fall on top of each other.
+Fry until golden brown, remove with a slotted spoon, and drain.
+
+# Omapodi (Fine Gram-Flour Noodles)
+yield: about 2 cups
+equipment: Murukku press with the fine-holed plate
+? Omapodi is named after omam (ajwain), which was missing; added 1/2 tsp ajwain as optional.
+1 cup gram flour (besan)
+1/2 tsp salt
+1/2 cup water
+1/2 tsp ajwain (carom seeds), optional
+vegetable oil, for deep frying
+>>
+Dissolve the salt in the water and mix with the flour (and ajwain) to make a dough.
+Heat the oil. Fill the press, fitted with the fine-holed plate, with dough.
+Squeeze out one large circle of fine noodles into the oil. When one side is golden, turn it over.
+When golden, remove from the oil. Make only one circle at a time; you will get about 4.
+Break into small pieces when cool.
+
+# Mixture (Savoury Snack Mix)
+yield: about 5 cups
+story: Make the Kara Boondi and Omapodi first.
+? "Sore" corrected to store.
+2 Tbsp chana dhal
+1/2 cup vegetable oil
+3 Tbsp curry leaves, broken
+2 cups kara boondi
+2 cups omapodi
+1/2 cup peanuts
+>>
+Soak the chana dhal in water for 2 hours. Drain, pat dry, and deep-fry in the oil until golden.
+In the same oil, fry the curry leaves for 1 minute.
+Mix the kara boondi, omapodi, peanuts, curry leaves and fried chana dhal. Store in airtight containers.
+
+# Murukku (Rice and Lentil Spirals)
+yield: about 30 murukkus
+equipment: Murukku press with a medium-holed plate
+? "1 tsp sesame oil" in the list but "sesame seeds" in the method; read as 1 tsp sesame seeds. Please check.
+? Water: noted that more than 1 cup may be needed for a pliable dough.
+1 tsp salt
+1 cup water, plus more as needed
+3 cups rice flour
+1 cup urad dhal flour
+2 tsp butter
+1 tsp sesame seeds
+vegetable oil, for frying
+>>
+Dissolve the salt in the water.
+Mix the salt water, flours, sesame seeds and butter into a smooth dough, like poori or bread dough.
+Heat the oil. Fill the press, fitted with the medium-holed plate, with dough.
+Press out string-like spirals about 3 inches across into the oil, 3 or 4 at a time.
+Turn them so both sides fry evenly. Remove when light brown.
+
+# Pakkoda (Onion and Cashew Fritters)
+yield: about 4 cups
+equipment: Deep pan for frying
+? "1 cashews" read as 10 cashews; the coriander leaves in the method were not listed, so added 2 Tbsp.
+1 cup gram flour (besan)
+1/2 cup rice flour
+1/4 cup water
+3/4 tsp salt
+3 Tbsp butter, melted
+1/2-inch piece ginger, chopped
+2 green chillies, chopped
+1/2 cup onions, chopped
+10 cashews, broken
+2 Tbsp coriander leaves, chopped
+2 cups vegetable oil
+>>
+Mix the flours, water, salt and butter. Mix in the ginger, chillies, onion, cashews and coriander.
+Heat the oil over medium heat. Pinch off small bits of dough with a teaspoon and drop them into the oil; pakkodas have no definite shape.
+Fry 5 to 7 at a time until golden brown. Remove with a slotted spoon and drain.
+
+# Ribbon Pakkoda (Spiced Gram-Flour Ribbons)
+yield: about 4 cups
+equipment: Murukku press with the ribbon plate
+2 cups gram flour (besan)
+1 cup rice flour
+1 tsp chilli powder
+2 tsp salt
+1/4 tsp fennel seeds, powdered
+1/4 tsp curry leaves, powdered
+1 Tbsp shortening
+water, as needed
+vegetable oil, for deep frying
+>>
+Combine everything except the oil, adding just enough water to make a firm dough (like bread or poori dough).
+Heat the oil in an iron skillet over medium heat.
+Fit the press with the plate that has two flat slits. Fill it and press the dough over the oil into short ribbons.
+When golden, remove from the oil and drain.
+
+# Masala Vadai (Lentil Fritters with Onion)
+yield: about 15 vadais
+equipment: Blender, deep pan for frying
+1/2 cup chana dhal
+1/2 cup urad dhal
+1/2 cup yellow split peas
+1 tsp salt
+1/4 tsp asafoetida
+2 medium onions, finely chopped
+2 green chillies, finely chopped
+2 cups vegetable oil
+>>
+Soak the dhals and peas together in water for 3 hours. Drain.
+Grind with the salt and asafoetida, using as little water as possible, to a coarse paste.
+Mix in the onion and chillies.
+Heat the oil. Pinch off lime-sized balls, flatten into patties, and deep-fry 3 or 4 at a time, turning so both sides brown evenly.
+opt: Vary the proportions of the dhals to taste, or use chana dhal alone.
+
+# Cabbage Vadai (Cabbage and Lentil Fritters)
+yield: about 20 vadais
+equipment: Blender, deep pan for frying
+? "1/ c. rice" is incomplete; read as 1/4 cup. Please check.
+1/4 cup rice
+1/2 cup chana dhal
+1/2 cup urad dhal
+1/2 cup split moong dhal
+5 green chillies, minced
+1 large onion, chopped
+1 cup cabbage, shredded
+salt, to taste
+1/8 tsp asafoetida
+vegetable oil, for deep frying
+>>
+Soak the rice and the dhals separately for 5 hours. Drain.
+Grind together with as little water as possible to a fine dough.
+Mix in the chillies, onion, cabbage, salt and asafoetida.
+Shape tablespoons of dough into balls and deep-fry 4 or 5 at a time until golden brown.
+Drain and serve hot with chutney.
+opt: Use shredded spinach instead of cabbage.
+
+# Aval Vadai (Rice-Flake and Potato Patties)
+yield: about 15 vadais
+equipment: Deep pan for frying
+1 cup aval (beaten rice)
+3 medium potatoes
+1/4 cup roasted peanuts
+3 Tbsp gram flour
+2 Tbsp grated coconut
+4 green chillies, chopped
+1/4 cup coriander leaves, chopped
+1 1/2 tsp chilli powder
+salt, to taste
+vegetable oil, for frying
+>>
+Wash the aval and drain.
+Boil, peel and mash the potatoes. Skin the peanuts and powder them coarsely.
+Mix the chillies, potatoes, gram flour, coconut, peanuts, coriander, chilli powder and salt. Lastly, add the aval and mix well.
+Flatten small portions into round patties and deep-fry until golden brown.
+Serve with tomato sauce or chutney.
+
+# Vegetable Samosas
+yield: 12 samosas
+equipment: Rolling pin, deep pan for frying
+## Pastry
+1/2 cup all-purpose flour
+1 Tbsp butter
+1/4 tsp salt
+2 Tbsp water
+>>
+Combine and knead well into a smooth, soft dough.
+## Filling
+3 Tbsp vegetable oil
+1/2 tsp mustard seeds
+1 onion, chopped
+2 green chillies, chopped
+1/2-inch piece fresh ginger, chopped
+1/8 tsp turmeric
+1/2 cup frozen peas and carrots
+1/2 tsp curry powder
+salt, to taste
+1/2 cup potatoes, boiled and cubed
+1 tsp coriander leaves
+2 tsp lemon juice
+>>
+Heat the oil and fry the mustard seeds. When they crackle, add the onion.
+When golden brown, add the chillies, ginger and turmeric. After 2 minutes, add the peas, carrots, curry powder and salt.
+When the vegetables are soft, add the potatoes, coriander and lemon juice. Mix well and remove from the heat.
+## Shaping and Frying
+vegetable oil, for deep frying
+>>
+Divide the dough into 6 balls. Roll each into a thin round and cut in half.
+Place a spoonful of filling on each half-circle, fold the sides over each other to make a triangle, and press the edges to seal.
+Deep-fry until golden brown.
+
+# Meat Samosas (with Egg-Roll Wrappers)
+yield: about 40 samosas
+equipment: Deep pan for frying
+? "Take i strip" corrected to take one strip.
+## Filling
+1 lb ground beef
+1 cup cabbage, chopped
+1 tsp coriander powder
+2 tsp cumin powder
+2 tsp chilli powder
+1 tsp ginger powder
+3 cloves garlic, minced
+salt, to taste
+>>
+Brown the meat in a saucepan. Add the rest of the filling ingredients and simmer for about 20 minutes, until done.
+## Shaping and Frying
+1 package large egg-roll wrappers
+vegetable oil, for deep frying
+>>
+Cut each wrapper into 4 strips.
+Fold one end of a strip diagonally to make a triangular pocket, fill with the meat, and keep folding to the end. Seal the edges with a little water.
+Deep-fry until golden brown.
+opt: Use the homemade pastry from Vegetable Samosas instead of egg-roll wrappers.
+
+# Vadagam (Sun-Dried Rice Crisps)
+yield: several jars
+equipment: Small blender, murukku press
+story: Vadagam are made once and stored for months. Deep-fry a few at a time whenever you want them.
+? "Add rice, flour" corrected to add the rice flour.
+? Oven drying at 450F would brown them; changed to a low oven (200F), turned off and on repeatedly, which matches the method described.
+3 green chillies
+1 pinch asafoetida
+1 tsp salt, or to taste
+1/4 cup water, for grinding
+1 tsp tapioca pearls
+1/4 cup water, for the tapioca
+1 1/2 cups water
+1 cup rice flour
+2 tsp lime juice
+>>
+In a small blender, grind the chillies, asafoetida and salt with 1/4 cup water to a fine paste.
+Cook the tapioca in 1/4 cup water until it dissolves into a glue-like liquid.
+Add 1 1/2 cups water and the chilli paste, and bring to a full boil.
+Stir in the rice flour, cover, and remove from the heat. After an hour, mix in the lime juice.
+Fill the press with the dough and press small rounds or any design onto a foil-lined tray.
+Dry in the sun, or in the oven: heat it to 200F, turn it off, and leave the tray inside. When the oven cools, heat it again. Repeat until the vadagam are completely dry.
+Store in airtight tins. To serve, deep-fry a few at a time.

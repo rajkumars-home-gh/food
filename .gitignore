@@ -1,0 +1,17 @@
+# LaTeX build artifacts (compiled PDFs are kept and committed)
+*.aux
+*.log
+*.idx
+*.ind
+*.ilg
+*.toc
+*.out
+*.lof
+*.lot
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

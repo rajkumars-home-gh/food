@@ -1,0 +1,349 @@
+chapter: Meat and Eggs
+file: oc-chapterMeat
+intro: These are the curries, fries and kebabs for meat days. Chicken is done when the largest piece, cut through its thickest part, shows no pink, or reads 165F on a thermometer. Mutton in South Indian recipes usually means goat, but lamb works just as well.
+
+# Kozhi Kulambu (Chicken Curry in Coconut Milk)
+yield: 5 to 7 servings
+equipment: Blender, 6-quart saucepan
+? Coriander seeds (3 tsp) were listed but never used; added them to the ground paste.
+4 lb chicken, cut into pieces
+! Spice Paste
+15 cashews
+2 tsp poppy seeds (optional)
+2 tsp cumin seeds
+3 tsp coriander seeds
+1 1/2 tsp whole black peppercorns
+5 dried red chillies
+1/4 cup water
+! Curry
+4 Tbsp vegetable oil
+1/2 cup shallots, chopped
+4 cups thick coconut milk
+2 tsp salt
+1/8 tsp turmeric
+>>
+Grind the paste ingredients with the water to a fine paste.
+In a 6-quart saucepan, sauté the shallots in the oil over medium heat for 2 minutes.
+Add the chicken and cook for 5 minutes.
+Add the coconut milk, spice paste, salt and turmeric.
+Simmer until the chicken is cooked and the gravy has thickened. Serve with plain rice.
+
+# Beef Vindaloo (Goan Vinegar and Spice Curry)
+yield: 6 servings
+equipment: Blender
+story: The meat marinates for 2 hours before cooking.
+? "Beef, park pork or duck" corrected to beef, pork or duck.
+? Salt (1/2 tsp) is low for 2 lb meat; added "plus more to taste".
+## Marinade
+6 dried red chillies
+1 Tbsp cumin seeds
+1 Tbsp mustard seeds
+1 tsp turmeric
+3 tsp curry powder
+5 black peppercorns
+5 cardamom pods
+5 cloves
+6 cinnamon sticks, 1 inch long
+1/2 tsp salt, plus more to taste
+1 cup vinegar
+2 lb beef, pork or duck, cut into cubes
+>>
+Grind the spices and salt with the vinegar to a smooth paste.
+Put the meat in a dish, cover with the paste, and leave to marinate for 2 hours.
+## Curry
+2 Tbsp butter
+3 bay leaves
+1 Tbsp fresh ginger, chopped
+2 cloves garlic, crushed
+4 cloves garlic, pulped in 1 cup water
+1 large onion, sliced
+>>
+In a heavy pan, heat the butter and add the meat with its marinade.
+After 2 minutes, add the bay leaves, ginger, crushed garlic, garlic water and onion.
+Simmer gently for about 2 hours, until the meat is tender. Taste for salt. Serve hot with rice.
+
+# Mutton Curry (Goat or Lamb with Potatoes and Yogurt)
+yield: 4 servings
+equipment: Spice grinder
+? Added "covered, about 30 minutes" for cooking the meat halfway.
+1 lb mutton (goat or lamb), cut into large pieces
+! Spice Powder
+3 dried red chillies
+1 tsp coriander seeds
+1 tsp cumin seeds
+1 tsp turmeric
+! Curry
+2 Tbsp butter
+2 medium onions, chopped
+1 oz (about 8 cloves) garlic, chopped
+2 tomatoes, cubed
+2 cups yogurt
+4 or 5 potatoes, cubed
+salt, to taste
+>>
+Grind the chillies, coriander, cumin and turmeric dry to a powder.
+Sauté the onion and garlic in the butter for a minute. Add the spice powder and stir for 2 minutes.
+Add the tomato. When the mixture turns golden, add the meat and yogurt. Cover and cook until the meat is half done (about 30 minutes).
+Add the potatoes, salt and enough water to make a gravy. Simmer for 30 to 45 minutes, until the meat is tender.
+
+# Pork Curry (Pork in Saffron-Yogurt Masala)
+yield: 6 servings
+equipment: Blender
+story: The pork marinates for 1 hour.
+2 lb pork, trimmed and cut into 2-inch squares
+! Marinade
+2 cardamom pods
+1-inch piece cinnamon stick
+4 whole cloves
+24 black peppercorns
+1 Tbsp coriander seeds
+5 Tbsp yogurt
+! Onion Paste
+2 medium onions
+1/2-inch piece fresh ginger
+1 clove garlic
+1 or 2 green chillies
+! To Finish
+10 almonds (optional)
+1/2 tsp saffron
+2 Tbsp hot milk
+4 Tbsp vegetable oil
+1 cup warm water
+salt, to taste
+>>
+Prick the pork with a fork. Grind the cardamom, cinnamon, cloves, peppercorns and coriander with enough water to make a fine paste. Mix with the yogurt, smear over the pork, and let stand for 1 hour.
+Grind the onions, ginger, garlic and chillies with enough water to make a fine paste.
+Blanch and slice the almonds. Soak the saffron in the hot milk.
+Heat the oil and fry the onion paste for 2 to 3 minutes. Add the pork and fry, stirring constantly, until light brown.
+Add the salt and warm water. Cover tightly and cook over low heat until tender and dry.
+Add the saffron and almonds, stir, and cook for 5 minutes. Serve hot.
+
+# Pork or Lamb Curry (Fennel and Coconut Masala)
+yield: 4 servings
+equipment: Blender
+? "Cumin powder leaves" corrected to cumin powder.
+1 tsp poppy seeds
+1/2 tsp fennel seeds
+2 cloves
+2 Tbsp shredded coconut
+6 Tbsp vegetable oil
+1 medium onion, chopped
+1/4 tsp ginger, chopped
+1 green chilli, whole
+1 lb pork or lamb, cut into cubes
+1 tsp coriander powder
+1 tsp cumin powder
+1 tsp chilli powder
+1/8 tsp turmeric
+1 tsp salt
+2 1/2 cups water
+>>
+Grind the poppy seeds, fennel, cloves and coconut with 2 Tbsp water to a smooth paste.
+In a skillet, sauté the onion, ginger and whole chilli in the oil. After a minute, add the meat and stir.
+After 2 minutes, add the paste and the coriander, cumin, chilli powder, turmeric and salt. Keep stirring for 5 minutes.
+Add the water and cook over medium heat until the meat is tender and the liquid has thickened. Serve hot with rice.
+
+# Kheema (Spiced Ground Meat with Peas)
+yield: 4 servings
+2 Tbsp butter
+1 onion, chopped
+1 tsp cumin powder
+1/8 tsp turmeric
+1 1/2 tsp ginger powder
+1/8 tsp ground black pepper
+1/8 tsp garlic powder
+1 tsp chilli powder
+1 tsp coriander powder
+1 lb ground beef or lamb
+10 oz frozen green peas
+1 large tomato, chopped
+1/4 cup tomato sauce
+1 tsp salt
+>>
+In a heavy saucepan, sauté the onion in the butter until golden brown.
+Add the spices and sauté for 2 minutes.
+Add the meat and brown evenly.
+Add the peas, tomato, tomato sauce and salt. Stir, cover tightly, reduce the heat and simmer for 30 minutes.
+Add a little water only if needed to keep it from burning. It should be moist, not stewy.
+opt: Use ground lamb instead of beef, or add diced potatoes along with the peas.
+
+# Masala Meat Fry (Pepper-Cumin Beef Fry)
+yield: 6 servings
+equipment: Blender
+? The original cooked the beef "until tender" with no liquid; added about 1 cup water. Please check.
+1 1/2 tsp whole peppercorns
+2 tsp whole cumin seeds
+2 lb stewing beef, cubed
+1 1/2 tsp turmeric
+salt, to taste
+about 1 cup water
+1 1/2 large onions, chopped
+4 Tbsp vegetable oil
+>>
+Grind the peppercorns and cumin with enough water to make a fine paste.
+Cook the beef with the paste, salt, turmeric and about 1 cup water, covered, until tender. Uncover and let any remaining liquid cook off.
+Sauté the onion in the oil until golden brown. Add the meat and fry until nicely browned. Serve hot.
+
+# Meat Fry (Dry-Cooked Spiced Meat)
+yield: 3 to 4 servings
+story: The meat cooks in its own juices; do not add water unless it is about to burn.
+3/4 lb meat, cut into small cubes
+2 medium onions, sliced lengthwise
+6 Tbsp vegetable oil
+1/2 tsp chilli powder
+1 tsp coriander powder
+1 tsp cumin powder
+1/8 tsp turmeric
+1 tsp salt
+1 tsp lemon juice
+>>
+Sauté the onion in the oil until golden.
+Add the spices, salt and meat. Cover and cook over medium heat, stirring now and then.
+When the juices have evaporated (after about 30 minutes), add the lemon juice.
+Cook until the meat is soft and the lemon juice is absorbed, 45 minutes to 1 hour in total.
+
+# Lamb Meatballs (Kola Urundai)
+yield: about 30 small meatballs
+equipment: Blender, deep pan for frying
+? "Deep fry in low heated oil" clarified as medium-low heat, so the centers cook through.
+1 lb ground lamb
+4 to 6 green chillies
+1/4-inch piece fresh ginger
+4 cloves garlic
+2 Tbsp pottu kadalai (roasted split chickpeas)
+1/4 medium onion, chopped
+1/4 tsp fennel seeds
+2-by-2-inch piece fresh coconut
+1 tsp salt
+2 Tbsp curry, mint or coriander leaves
+bread crumbs, for coating
+vegetable oil, for deep frying
+>>
+Grind everything except the lamb, crumbs and oil with very little water to a coarse, thick paste.
+Mix the paste with the lamb and shape into balls about the size of a large cherry.
+Roll in bread crumbs and deep-fry over medium-low heat until cooked through. Serve as a snack with ketchup.
+opt: For meatball kurma, make lime-sized meatballs, skip the crumbs and frying, and simmer them in any kurma or curry until cooked through.
+
+# Lamb Kebab (Lamb and Chana Dhal Patties)
+yield: 15 kebabs
+equipment: Pressure cooker, food processor
+? "1/4 chana dhal" read as 1/4 cup.
+? Added a step to cook off any remaining liquid, so the mixture holds a shape.
+1 lb lamb, cut into 1/2-inch cubes
+1/4 cup chana dhal
+1 onion, chopped
+3 green chillies
+1/4 cup yogurt
+1/4 tsp chilli powder
+1/2 tsp coriander powder
+4 cloves
+2 cardamom pods
+1 piece cinnamon
+1/2-inch piece ginger
+4 cloves garlic
+1 tsp salt
+1/2 cup water
+1 egg
+vegetable oil, for frying
+>>
+Pressure-cook everything except the egg and oil for 6 to 7 minutes. If any liquid remains, cook uncovered until dry.
+Grind with the egg in a food processor to a coarse paste, adding a little water only if needed.
+Shape into 15 balls, flatten, and deep-fry until golden brown on both sides.
+
+# Tandoori Chicken (Spiced and Vinegar-Marinated)
+yield: 4 to 6 servings
+equipment: Blender, oven
+story: Start in the morning for dinner: the chicken marinates for 8 to 10 hours.
+1 whole chicken, skinned and cut into medium pieces
+! Spice Paste
+6 cloves garlic
+2-inch piece ginger
+8 cloves
+2-inch piece cinnamon
+10 black peppercorns
+3 green chillies
+2 tsp coriander leaves, chopped
+1 1/2 tsp salt
+! Marinade
+5 Tbsp tomato puree
+3 Tbsp vegetable oil
+5 Tbsp vinegar
+5 Tbsp plain yogurt
+>>
+Grind the spice paste ingredients with very little water to a fine paste.
+In a saucepan, mix the chicken with the paste and 1/4 cup water. Boil over high heat until the water evaporates; the chicken will be about half cooked.
+Mix the tomato puree, oil, vinegar and yogurt in a wide bowl. Dip each piece of chicken in it and arrange in a baking dish. Pour the rest of the sauce over.
+Refrigerate for 8 to 10 hours, turning the pieces once so they are well coated.
+Take the dish out of the refrigerator 15 to 20 minutes before baking. Preheat the oven to 350F.
+Bake for 30 minutes, or until the chicken is cooked through.
+
+# Tandoori Chicken (Yogurt-Marinated)
+photo: oc-tandoori-chicken-yogurt
+yield: 6 to 8 servings
+equipment: Blender, oven
+story: Start a day ahead: the chicken marinates for 24 hours.
+? "41b." corrected to 4 lb.
+4 lb chicken, skinned and cut into pieces
+1 1/2 tsp salt
+2 Tbsp lemon juice
+! Marinade
+3 Tbsp coriander leaves, chopped
+6 cloves garlic
+2-inch piece ginger
+8 cloves
+2-inch piece cinnamon
+2 cardamom pods
+3 green chillies
+1/2 tsp turmeric
+1 cup plain yogurt
+3 Tbsp vegetable oil
+>>
+Cut deep slits in all the chicken pieces. Mix the salt with the lemon juice and pour into the slits.
+Grind the coriander, garlic, ginger, cloves, cinnamon, cardamom, chillies and turmeric with very little water to a smooth paste.
+Mix the paste with the yogurt and oil in a wide bowl. Dip each piece in the marinade, pressing it into the slits.
+Arrange in a baking dish and refrigerate for 24 hours.
+Preheat the oven to 350F. Bake uncovered for 30 minutes, or until the chicken is cooked through.
+
+# Egg Curry (Eggs in Coconut Gravy)
+yield: 5 servings
+? "1 Tbsp. salt of oil" garbled; 1 Tbsp salt would be far too much, so changed to 1 tsp.
+? "Turmeric seeds" corrected to turmeric; "1 raw egg onion" read as 1 raw egg.
+4 Tbsp vegetable oil
+3/4 cup onion, chopped
+1/2 tsp chilli powder
+1 tsp cumin powder
+1 tsp coriander powder
+3 cups thick coconut milk
+1 tsp salt
+1/8 tsp turmeric
+4 eggs, hard-boiled and halved
+1 raw egg
+>>
+In a 4-quart saucepan, heat the oil and sauté the onion until golden brown.
+Add the chilli powder, cumin, coriander, coconut milk, salt and turmeric.
+When it comes to a full boil, add the halved eggs and break the raw egg into the gravy.
+Cook for 15 minutes and remove from the heat. Serve hot with rice.
+
+# Egg and Potato Curry
+yield: 4 servings
+equipment: Blender
+story: Goes well with bread, chappathi or rice.
+? "10 grams coconut" converted to about 2 Tbsp grated coconut.
+1 tsp coriander seeds
+2 Tbsp grated coconut
+1 dried red chilli
+1/8 tsp turmeric
+1 clove garlic
+1/2-inch piece ginger
+1 Tbsp onion, chopped
+3 Tbsp coriander leaves, chopped
+1 Tbsp vegetable oil
+2 cups water
+salt, to taste
+4 eggs, hard-boiled and halved
+4 medium potatoes, boiled and cubed
+>>
+Grind the coriander seeds, coconut, chilli, turmeric, garlic, ginger, onion and 2 Tbsp of the coriander leaves with enough water to make a fine paste.
+Sauté the paste in the oil for 1 minute. Add the water and salt and simmer until the masala is cooked.
+Add the eggs and potatoes, bring to a full boil, and simmer for 5 minutes.
+Garnish with the rest of the coriander leaves.

@@ -1,0 +1,49 @@
+chapter: Drinks
+file: oc-chapterDrinks
+intro: Party punches for a crowd.
+
+# Mango Fruit Punch
+yield: 20 to 30 servings
+equipment: Punch bowl
+? "Server 20-30" corrected to serves 20 to 30.
+2 lb canned mango pulp
+46 oz Hawaiian Punch
+6 oz frozen lemonade concentrate
+1 can crushed pineapple (or fruit cocktail)
+1 quart orange sherbet
+1 quart 7-Up
+1 quart ginger ale
+vanilla ice cream (optional)
+>>
+Combine everything in a punch bowl.
+For a thick, malt-like punch, add vanilla ice cream.
+
+# Lime Sherbet Punch
+yield: about 15 servings
+equipment: Punch bowl
+1 quart lime sherbet
+1 can crushed pineapple
+1 quart ginger ale
+1 quart 7-Up
+ice cubes
+orange slices, for decoration
+>>
+Mix the sherbet, pineapple, ginger ale and 7-Up with ice cubes in a punch bowl.
+Decorate with orange slices.
+
+# Apple-Cider Punch (with Whiskey)
+yield: about 30 servings
+equipment: Punch bowl
+story: Contains alcohol: for adults only.
+4 quarts apple cider, chilled
+1 quart orange juice, chilled
+2 quarts ginger ale, chilled
+1/2 cup lemon juice
+3 cups whiskey
+2 oranges, sliced
+2 apples, sliced
+1 sprig mint leaves
+>>
+In a punch bowl, mix the cider, orange juice, ginger ale, lemon juice and whiskey.
+Garnish with orange and apple slices and mint.
+Do not add ice to the punch, but keep an ice bucket nearby for guests.

@@ -1,0 +1,154 @@
+chapter: Soups
+file: oc-chapterSoups
+intro: Soups collected from friends and travels, from a New England chowder to a Dominican sancocho and a chilled three-melon soup for summer. For the South Indian soups (rasam), see the Stews chapter.
+
+# New England Clam Chowder
+yield: 6 servings
+cuisine: American
+equipment: Pressure cooker (optional)
+? The bay leaves were listed but never used; added them with the potatoes.
+1/2 lb bacon
+4 cans (10 oz each) clams
+2 onions, chopped
+5 stalks celery, chopped
+2 potatoes, diced
+2 bay leaves
+2 cups half-and-half
+2 cups milk
+1 tsp ground black pepper
+1 tsp salt, or to taste
+>>
+Drain the clams and save the juice.
+Heat a pot or pressure cooker over high heat and fry the bacon until crisp. Remove and save.
+Fry the onion and celery in the bacon fat until the onion is soft and translucent (about 10 minutes).
+Add the potatoes, bay leaves, and the clam juice plus enough water to make 4 cups.
+Cover and cook until the potatoes are done: 8 minutes at high pressure (15 psi) with a cold-water release, or 20 minutes over low heat in a pot.
+Uncover, remove the bay leaves, and add the milk, half-and-half, salt, pepper and clams. Simmer until heated through.
+Crumble the bacon on top and serve.
+
+# Sancocho (Hearty Dominican Meat and Root Vegetable Stew)
+yield: 10 to 12 servings
+cuisine: Dominican
+story: The meats marinate for 30 minutes or more.
+? "Poer" corrected to pork; "name" and "ayuma" to ñame (yam) and auyama (pumpkin); "plaintain" to plantain.
+? The corn and cassava were listed but not placed in the method; they go in with the grated plantain.
+## Meats and Marinade
+1 lb beef stew meat
+1 lb goat meat
+1 lb pork stew meat
+1 lb chicken
+1 lb ribs
+1 lb sausage, chopped
+1 lb ham or beef bones
+2 Tbsp lime juice (2 limes)
+1 tsp oregano
+1 tsp cilantro (fresh or dried)
+1 tsp salt
+1 tsp garlic, minced to a paste
+>>
+Cut all the meat into small pieces. Toss with the lime juice, oregano, cilantro, salt and garlic, and marinate for 30 minutes or more.
+## Stew
+1/4 cup vegetable oil
+2 quarts water
+1/2 lb \~{n}ame (yam), peeled and cut
+1/2 lb auyama (pumpkin), peeled and cut
+1/2 lb yautia (taro), peeled and cut
+2 green plantains, peeled
+1/2 lb cassava (yuca), peeled and cut
+2 corn cobs, cut into 1/2-inch slices
+salt, to taste
+>>
+Heat the oil in a large heavy pot over medium heat with the sausage.
+Add the beef, brown, cover and cook for 10 minutes. Add the pork and cook for 15 minutes.
+Add the bones and goat and simmer for 15 minutes. Add the chicken and cook for 5 minutes more, about 45 minutes in all.
+Add the water and bring to a boil. Add the yam, pumpkin, taro and 1 plantain, roughly chopped, and simmer for 15 minutes.
+Grate the second plantain and add it with the cassava and corn. Add water to just cover everything.
+Cook for another 15 minutes or so, until everything is tender. Add salt to taste and serve.
+
+# Italian Chicken Soup (with Sausage, Barley and Lentils)
+yield: 8 servings
+cuisine: Italian
+equipment: Pressure cooker (optional)
+? The lentils were listed but not in the method; added them with the chickpeas.
+? Simmering time increased from 30 to about 40 minutes, since barley needs longer. Please check.
+2 lb chicken, cut into small pieces
+4 links (1 lb) chicken (or other) sausage
+2 Tbsp vegetable oil
+1 large onion, chopped
+2 cloves garlic, chopped
+1 cup barley
+1 can (16 oz) chickpeas, with liquid
+1 cup lentils
+2 cups tomatoes, chopped (fresh or canned)
+16 oz frozen spinach (or 1 fresh bunch)
+1 cup parsley, chopped (optional)
+4 cups chicken stock
+ground black pepper and salt, to taste
+>>
+Remove the sausage casings if possible and cut into small pieces.
+Heat the oil over high heat in a heavy pot and brown the sausage (about 5 minutes). Remove with a slotted spoon.
+Brown the chicken in the same pot, in batches, about 2 minutes per side. Remove.
+Add the onion and garlic and cook over medium heat until translucent (about 5 minutes). Add the barley and toss for 2 minutes.
+Return the sausage and chicken. Add the chickpeas with their liquid, the lentils, spinach, tomatoes and parsley. Add enough stock to cover the chicken completely.
+Bring to a boil, cover, and simmer for about 40 minutes, until the barley is tender (or cook at high pressure for 12 minutes).
+Season with pepper and salt. Depending on the stock, it may need none or up to 2 tsp salt.
+
+# Pho Ga (Vietnamese Chicken Noodle Soup)
+yield: 4 servings
+cuisine: Vietnamese
+equipment: Pressure cooker
+? "Stat-anise", "cinnmon", "minuted" typos corrected. (The new cookbook has its own Pho Ga with drumsticks; this version uses a whole cut-up chicken.)
+## Broth
+1 Tbsp vegetable oil
+2 onions, peeled and quartered
+2-inch piece ginger, sliced
+3 lb chicken, cut up
+1/4 cup fish sauce
+1 small bunch coriander leaves
+3 star anise pods
+1 Tbsp fennel seeds
+1 Tbsp coriander seeds
+1 stick cinnamon
+4 cloves
+1 tsp sugar
+2 quarts water
+>>
+Heat the oil in a pressure cooker over high heat. Add the onion and ginger, cut side down, and leave without moving for 5 minutes, until charred.
+Add the chicken and toss for 2 minutes, until browned.
+Add the fish sauce, coriander leaves, spices, sugar and water. Cover, bring to high pressure and cook for 20 minutes. Release the pressure quickly by running cold water over the lid.
+Remove the chicken. When cool enough to handle, discard the skin and bones.
+Strain the broth through a fine sieve. Wait 5 minutes for the fat and scum to rise, and skim them off.
+## To Serve
+1 onion, thinly sliced
+1 cup scallions, thinly sliced
+2 Thai or serrano chillies, thinly sliced (optional)
+4 servings pho noodles, prepared as the package directs
+>>
+Put some sliced onion and scallion in each bowl. Add noodles and chicken, and ladle in broth to cover.
+Serve with the sliced chillies.
+
+# Three-Melon Soup (Chilled)
+yield: 6 servings
+story: Chill the purées for at least 3 hours.
+? The original ended after chilling; added serving instructions using the listed garnishes.
+## Purées
+3 1/2 cups honeydew, coarsely chopped
+3 Tbsp lime juice
+3 cups watermelon, seeded and coarsely chopped
+3 Tbsp lemon juice
+3 1/2 cups cantaloupe, coarsely chopped
+1/4 cup orange juice
+>>
+Blend the honeydew with 2 Tbsp lime juice until finely puréed. Taste and add more lime juice if needed. Transfer to a bowl.
+Rinse the blender. Blend the watermelon with 2 Tbsp lemon juice until finely puréed; taste and add more lemon juice if needed. Transfer to a bowl.
+Rinse the blender. Blend the cantaloupe with the orange juice and 1 Tbsp lemon juice until finely puréed; taste and adjust. Transfer to a bowl.
+Chill all three purées for at least 3 hours.
+## Garnishes
+1/2 cup strawberries, chopped
+1/4 cup sour cream
+1/4 cup mint leaves
+1/3 cup feta cheese (optional)
+1 serrano chilli, sliced (optional)
+>>
+Pour the three purées into each bowl at the same time from three cups, so they sit side by side.
+Garnish with strawberries, a spoonful of sour cream, mint, and the feta and chilli, if using.

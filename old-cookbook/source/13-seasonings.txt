@@ -1,0 +1,67 @@
+chapter: Seasonings
+file: oc-chapterSeasonings
+intro: Podis are dry spice powders kept in jars on the counter. A spoonful mixed with sesame oil or ghee is eaten with idli and dosai, or mixed into hot rice. Store them airtight.
+
+# Dosai Podi (Spice Powder for Idli and Dosai)
+yield: about 2 1/2 cups
+equipment: Blender or spice grinder
+? Also called milagu podi. The idli podi note from the original Idli recipe is included here as a variation.
+1 cup urad dhal
+1 cup chana dhal
+10 to 15 dried red chillies
+1/4-inch piece asafoetida (or 1/4 tsp powder)
+8 to 10 tsp vegetable oil
+4 Tbsp sesame seeds
+2 tsp salt
+>>
+Fry the urad dhal, chana dhal, red chillies and asafoetida separately, each in 2 tsp oil, until golden brown. Grind together to a powder.
+Dry-roast the sesame seeds and grind to a coarse powder.
+Mix the two powders well with the salt.
+Serve with idli and dosai, mixed with a little sesame oil or ghee.
+opt: Idli podi (hotter): fry 1 cup dried red chillies, 1/2 cup urad dhal, 1/4 cup chana dhal and 1/4 cup sesame seeds in a drop of oil until golden brown, grind to a coarse powder, and add salt to taste.
+
+# Thengai Podi (Coconut Spice Powder)
+yield: about 2 cups
+equipment: Blender or spice grinder
+2 cups coconut flakes
+4 to 6 dried red chillies
+1 tsp mustard seeds
+4 tsp urad dhal
+1/4-inch piece asafoetida (or 1/4 tsp powder)
+2 1/2 tsp vegetable oil
+1 tsp salt
+>>
+Fry the coconut, chillies, mustard seeds, urad dhal and asafoetida separately, each in 1/2 tsp oil, until golden brown.
+Grind the coconut and chillies dry first. Add the mustard seeds, urad dhal and asafoetida and grind to a coarse powder.
+Add the salt, mix well, and bottle. Good with idli or dosai.
+
+# Paruppu Podi (Lentil Powder for Rice)
+yield: about 4 cups
+equipment: Blender or spice grinder
+1 cup chana dhal
+1 cup urad dhal
+1 cup toor dhal
+1 cup sesame seeds
+4 dried red chillies
+4 tsp vegetable oil
+2 tsp salt
+>>
+Fry the chana dhal, urad dhal and toor dhal separately, each in 1 tsp oil, until golden brown. Grind together dry with the salt.
+Fry the sesame seeds in 1 tsp oil and the chillies in a drop of oil. Grind together to a coarse powder.
+Mix with the dhal powder.
+Mix into hot plain rice with a little oil or ghee.
+
+# Creole Seasoning
+yield: about 3/4 cup
+cuisine: Creole
+story: Used in Jambalaya.
+2 1/2 Tbsp paprika
+2 Tbsp salt
+1 Tbsp garlic powder
+1 Tbsp ground black pepper
+1 Tbsp onion powder
+1 Tbsp cayenne pepper
+1 Tbsp dried oregano
+1 Tbsp dried thyme
+>>
+Mix well and store in an airtight jar.

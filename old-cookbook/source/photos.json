@@ -1,0 +1,952 @@
+[
+ [
+  "oc-adai",
+  "Adai (Lentil and Rice Pancakes)",
+  "Breakfast"
+ ],
+ [
+  "oc-appam",
+  "Appam (Fermented Rice Hoppers)",
+  "Breakfast"
+ ],
+ [
+  "oc-chappathi",
+  "Chappathi (Whole-Wheat Flatbread)",
+  "Breakfast"
+ ],
+ [
+  "oc-dosai",
+  "Dosai (Fermented Rice and Lentil Crepes)",
+  "Breakfast"
+ ],
+ [
+  "oc-masala-dosai",
+  "Masala Dosai (Dosai with Spiced Potato Filling)",
+  "Breakfast"
+ ],
+ [
+  "oc-aval-dosai",
+  "Aval Dosai (Rice-Flake Pancakes)",
+  "Breakfast"
+ ],
+ [
+  "oc-instant-dosai",
+  "Instant Dosai (All-Purpose Flour Dosai)",
+  "Breakfast"
+ ],
+ [
+  "oc-idli",
+  "Idli (Steamed Rice Cakes)",
+  "Breakfast"
+ ],
+ [
+  "oc-rava-idli",
+  "Rava Idli (Cream of Wheat Idli)",
+  "Breakfast"
+ ],
+ [
+  "oc-kichadi",
+  "Kichadi (Spiced Rice-Noodle Stir-Fry)",
+  "Breakfast"
+ ],
+ [
+  "oc-paratta",
+  "Paratta (Flaky Layered Flatbread)",
+  "Breakfast"
+ ],
+ [
+  "oc-poori",
+  "Poori (Puffed Fried Bread)",
+  "Breakfast"
+ ],
+ [
+  "oc-puttu",
+  "Puttu (Steamed Rice Flour with Coconut)",
+  "Breakfast"
+ ],
+ [
+  "oc-uppuma",
+  "Uppuma (Savory Semolina Porridge)",
+  "Breakfast"
+ ],
+ [
+  "oc-ven-pongal",
+  "Ven Pongal (Peppery Rice and Moong Dhal)",
+  "Breakfast"
+ ],
+ [
+  "oc-idli-vegetable-sandwich",
+  "Idli Vegetable Sandwich (Vegetable-Stuffed Idli)",
+  "Breakfast"
+ ],
+ [
+  "oc-tomato-bread-uppuma",
+  "Tomato Bread Uppuma (Spiced Bread Cubes with Tomato)",
+  "Breakfast"
+ ],
+ [
+  "oc-masala-bread",
+  "Masala Bread (Spice-Paste Fried Bread)",
+  "Breakfast"
+ ],
+ [
+  "oc-new-england-clam-chowder",
+  "New England Clam Chowder",
+  "Soups"
+ ],
+ [
+  "oc-sancocho",
+  "Sancocho (Hearty Dominican Meat and Root Vegetable Stew)",
+  "Soups"
+ ],
+ [
+  "oc-italian-chicken-soup",
+  "Italian Chicken Soup (with Sausage, Barley and Lentils)",
+  "Soups"
+ ],
+ [
+  "oc-pho-ga",
+  "Pho Ga (Vietnamese Chicken Noodle Soup)",
+  "Soups"
+ ],
+ [
+  "oc-three-melon-soup",
+  "Three-Melon Soup (Chilled)",
+  "Soups"
+ ],
+ [
+  "oc-avial",
+  "Avial (Mixed Vegetables in Coconut and Yogurt)",
+  "Vegetables"
+ ],
+ [
+  "oc-beans-poriyal",
+  "Beans Poriyal (Green Beans with Coconut)",
+  "Vegetables"
+ ],
+ [
+  "oc-broccoli-or-asparagus-kootu",
+  "Broccoli or Asparagus Kootu (Vegetables with Moong Dhal)",
+  "Vegetables"
+ ],
+ [
+  "oc-brussels-sprouts-kootu",
+  "Brussels Sprouts Kootu (Brussels Sprouts with Chana Dhal)",
+  "Vegetables"
+ ],
+ [
+  "oc-cabbage-poriyal",
+  "Cabbage Poriyal (Cabbage with Dhal and Coconut)",
+  "Vegetables"
+ ],
+ [
+  "oc-cabbage-thoran",
+  "Cabbage Thoran (Cabbage with Peas and Coconut)",
+  "Vegetables"
+ ],
+ [
+  "oc-cabbage-rolls",
+  "Cabbage Rolls (Stuffed Cabbage Fritters)",
+  "Vegetables"
+ ],
+ [
+  "oc-carrot-poriyal",
+  "Carrot Poriyal (Stir-Fried Shredded Carrots)",
+  "Vegetables"
+ ],
+ [
+  "oc-carrot-salad",
+  "Carrot Salad",
+  "Vegetables"
+ ],
+ [
+  "oc-cauliflower-poriyal",
+  "Cauliflower Poriyal (Spiced Cauliflower)",
+  "Vegetables"
+ ],
+ [
+  "oc-cauliflower-fritters",
+  "Cauliflower Fritters (Egg-Battered Cauliflower)",
+  "Vegetables"
+ ],
+ [
+  "oc-cauliflower-with-egg",
+  "Cauliflower with Egg (Cauliflower Scrambled with Egg)",
+  "Vegetables"
+ ],
+ [
+  "oc-stuffed-baby-eggplants",
+  "Stuffed Baby Eggplants (Pan-Fried with Spiced Dhal Stuffing)",
+  "Vegetables"
+ ],
+ [
+  "oc-ennai-kathirikkai-varuval",
+  "Ennai Kathirikkai Varuval (Eggplants Stuffed with Coconut Masala)",
+  "Vegetables"
+ ],
+ [
+  "oc-paruppu-usili",
+  "Paruppu Usili (Crumbled Spiced Lentils with Cabbage)",
+  "Vegetables"
+ ],
+ [
+  "oc-potato-fry",
+  "Potato Fry (Spiced Diced Potatoes)",
+  "Vegetables"
+ ],
+ [
+  "oc-potato-poriyal",
+  "Potato Poriyal (Boiled Potatoes with Tempering)",
+  "Vegetables"
+ ],
+ [
+  "oc-spinach-poriyal",
+  "Spinach Poriyal (Stir-Fried Spinach with Coconut)",
+  "Vegetables"
+ ],
+ [
+  "oc-keerai-masiyal",
+  "Keerai Masiyal (Mashed Spinach)",
+  "Vegetables"
+ ],
+ [
+  "oc-vegetable-cutlets",
+  "Vegetable Cutlets (Spiced Potato and Vegetable Patties)",
+  "Vegetables"
+ ],
+ [
+  "oc-cucumber-kosumalli",
+  "Cucumber Kosumalli (Cucumber and Moong Dhal Salad)",
+  "Vegetables"
+ ],
+ [
+  "oc-coconut-chutney",
+  "Coconut Chutney",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-coriander-chutney",
+  "Coriander Chutney (Kothamalli Chutney)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-onion-chutney",
+  "Onion Chutney",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-sesame-chutney",
+  "Sesame Chutney (Ellu Chutney)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-kothamalli-pudina-thuvayal",
+  "Kothamalli Pudina Thuvayal (Coriander and Mint Relish)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-kathirikkai-thuvayal",
+  "Kathirikkai Thuvayal (Roasted Eggplant Relish)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-paruppu-thuvayal",
+  "Paruppu Thuvayal (Roasted Lentil Relish)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-squash-thuvayal",
+  "Squash Thuvayal (Squash and Coconut Relish)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-thengai-pachadi",
+  "Thengai Pachadi (Coconut and Potato in Yogurt)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-kathirikkai-pachadi",
+  "Kathirikkai Pachadi (Roasted Eggplant in Yogurt)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-squash-pachadi",
+  "Squash Pachadi (Squash in Tamarind and Coconut)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-thakkali-pachadi",
+  "Thakkali Pachadi (Tomato and Pea Relish)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-vengaya-pachadi",
+  "Vengaya Pachadi (Onion Yogurt Raita)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-cranberry-pickle",
+  "Cranberry Pickle",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-eggplant-pickle",
+  "Eggplant Pickle (Sweet and Sour, with Vinegar)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-kathirikkai-oorugai",
+  "Kathirikkai Oorugai (Eggplant Pickle in Sesame Oil)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-lemon-pickle",
+  "Lemon Pickle (Elumichai Oorugai)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-vegetable-pickle",
+  "Vegetable Pickle (Mixed Vegetable Oorugai)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-thakkali-thokku",
+  "Thakkali Thokku (Tomato Pickle)",
+  "Chutneys, Pickles and Pachadis"
+ ],
+ [
+  "oc-plain-rice",
+  "Plain Rice",
+  "Rice"
+ ],
+ [
+  "oc-bisi-bele-bath",
+  "Bisi Bele Bath (Spiced Rice, Lentil and Vegetable Pot)",
+  "Rice"
+ ],
+ [
+  "oc-coconut-rice",
+  "Coconut Rice (Thengai Sadam)",
+  "Rice"
+ ],
+ [
+  "oc-lemon-rice",
+  "Lemon Rice (Elumichai Sadam)",
+  "Rice"
+ ],
+ [
+  "oc-tamarind-rice",
+  "Tamarind Rice (Puliyodarai)",
+  "Rice"
+ ],
+ [
+  "oc-yogurt-rice",
+  "Yogurt Rice (Thayir Sadam)",
+  "Rice"
+ ],
+ [
+  "oc-sesame-rice",
+  "Sesame Rice (Ellu Sadam)",
+  "Rice"
+ ],
+ [
+  "oc-eggplant-rice",
+  "Eggplant Rice (Vangi Bath)",
+  "Rice"
+ ],
+ [
+  "oc-tomato-rice",
+  "Tomato Rice (Stovetop)",
+  "Rice"
+ ],
+ [
+  "oc-tomato-rice-baked",
+  "Tomato Rice (Baked)",
+  "Rice"
+ ],
+ [
+  "oc-peas-rice",
+  "Peas Rice (Pattani Sadam)",
+  "Rice"
+ ],
+ [
+  "oc-ghee-rice",
+  "Ghee Rice (Nei Choru)",
+  "Rice"
+ ],
+ [
+  "oc-cauliflower-pulav",
+  "Cauliflower Pulav (Spiced Basmati with Cauliflower)",
+  "Rice"
+ ],
+ [
+  "oc-vegetable-pulav",
+  "Vegetable Pulav (Spiced Rice with Vegetables)",
+  "Rice"
+ ],
+ [
+  "oc-biriyani",
+  "Biriyani (Game Hen, Lamb or Chicken)",
+  "Rice"
+ ],
+ [
+  "oc-chicken-biriyani",
+  "Chicken Biriyani (Coconut Milk Biriyani)",
+  "Rice"
+ ],
+ [
+  "oc-chettinad-biriyani",
+  "Chettinad Biriyani (Spiced Coconut Biriyani)",
+  "Rice"
+ ],
+ [
+  "oc-meat-biriyani",
+  "Meat Biriyani (Baked Meat and Rice)",
+  "Rice"
+ ],
+ [
+  "oc-sambar",
+  "Sambar (Lentil and Vegetable Stew)",
+  "Stews"
+ ],
+ [
+  "oc-coconut-sambar",
+  "Coconut Sambar (Sambar with Roasted Coconut Masala)",
+  "Stews"
+ ],
+ [
+  "oc-tomato-and-carrot-sambar",
+  "Tomato and Carrot Sambar",
+  "Stews"
+ ],
+ [
+  "oc-tomato-rasam",
+  "Tomato Rasam (Peppery Tomato Broth)",
+  "Stews"
+ ],
+ [
+  "oc-tamarind-tomato-rasam",
+  "Tamarind-Tomato Rasam (Garlic Rasam)",
+  "Stews"
+ ],
+ [
+  "oc-lemon-rasam",
+  "Lemon Rasam",
+  "Stews"
+ ],
+ [
+  "oc-mor-kulambu",
+  "Mor Kulambu (Buttermilk Stew with Vegetables)",
+  "Stews"
+ ],
+ [
+  "oc-milagu-kulambu",
+  "Milagu Kulambu (Black Pepper Stew)",
+  "Stews"
+ ],
+ [
+  "oc-vathal-kulambu",
+  "Vathal Kulambu (Tamarind Stew with Sun-Dried Vegetables)",
+  "Stews"
+ ],
+ [
+  "oc-eggplant-puli-kulambu",
+  "Eggplant Puli Kulambu (Eggplant in Tamarind Gravy)",
+  "Stews"
+ ],
+ [
+  "oc-paruppu-urundai-kulambu",
+  "Paruppu Urundai Kulambu (Lentil Dumplings in Tamarind Gravy)",
+  "Stews"
+ ],
+ [
+  "oc-paruppu",
+  "Paruppu (Plain Dhal)",
+  "Stews"
+ ],
+ [
+  "oc-keerai-mor-kootu",
+  "Keerai Mor Kootu (Spinach in Spiced Yogurt)",
+  "Stews"
+ ],
+ [
+  "oc-ennai-kathirikkai",
+  "Ennai Kathirikkai (Stuffed Eggplant in Tamarind Sauce)",
+  "Stews"
+ ],
+ [
+  "oc-thakkali-curry",
+  "Thakkali Curry (Tomatoes in Coconut Milk)",
+  "Stews"
+ ],
+ [
+  "oc-mushroom-kurma",
+  "Mushroom Kurma (Vegetables in Coconut-Spice Gravy)",
+  "Stews"
+ ],
+ [
+  "oc-potato-curry",
+  "Potato Curry (Potato and Pea Masala)",
+  "Stews"
+ ],
+ [
+  "oc-chole",
+  "Chole (Punjabi Chickpea Curry)",
+  "Stews"
+ ],
+ [
+  "oc-kondakadalai-curry",
+  "Kondakadalai Curry (Chickpeas with Onion-Chilli Paste)",
+  "Stews"
+ ],
+ [
+  "oc-chickpea-and-potato-curry",
+  "Chickpea and Potato Curry",
+  "Stews"
+ ],
+ [
+  "oc-kozhi-kulambu",
+  "Kozhi Kulambu (Chicken Curry in Coconut Milk)",
+  "Meat and Eggs"
+ ],
+ [
+  "oc-beef-vindaloo",
+  "Beef Vindaloo (Goan Vinegar and Spice Curry)",
+  "Meat and Eggs"
+ ],
+ [
+  "oc-mutton-curry",
+  "Mutton Curry (Goat or Lamb with Potatoes and Yogurt)",
+  "Meat and Eggs"
+ ],
+ [
+  "oc-pork-curry",
+  "Pork Curry (Pork in Saffron-Yogurt Masala)",
+  "Meat and Eggs"
+ ],
+ [
+  "oc-pork-or-lamb-curry",
+  "Pork or Lamb Curry (Fennel and Coconut Masala)",
+  "Meat and Eggs"
+ ],
+ [
+  "oc-kheema",
+  "Kheema (Spiced Ground Meat with Peas)",
+  "Meat and Eggs"
+ ],
+ [
+  "oc-masala-meat-fry",
+  "Masala Meat Fry (Pepper-Cumin Beef Fry)",
+  "Meat and Eggs"
+ ],
+ [
+  "oc-meat-fry",
+  "Meat Fry (Dry-Cooked Spiced Meat)",
+  "Meat and Eggs"
+ ],
+ [
+  "oc-lamb-meatballs",
+  "Lamb Meatballs (Kola Urundai)",
+  "Meat and Eggs"
+ ],
+ [
+  "oc-lamb-kebab",
+  "Lamb Kebab (Lamb and Chana Dhal Patties)",
+  "Meat and Eggs"
+ ],
+ [
+  "oc-tandoori-chicken",
+  "Tandoori Chicken (Spiced and Vinegar-Marinated)",
+  "Meat and Eggs"
+ ],
+ [
+  "oc-tandoori-chicken-yogurt",
+  "Tandoori Chicken (Yogurt-Marinated)",
+  "Meat and Eggs"
+ ],
+ [
+  "oc-egg-curry",
+  "Egg Curry (Eggs in Coconut Gravy)",
+  "Meat and Eggs"
+ ],
+ [
+  "oc-egg-and-potato-curry",
+  "Egg and Potato Curry",
+  "Meat and Eggs"
+ ],
+ [
+  "oc-meen-kulambu",
+  "Meen Kulambu (Tamarind Fish Curry)",
+  "Fish and Seafood"
+ ],
+ [
+  "oc-meen-kulambu-with-ground-masala",
+  "Meen Kulambu with Ground Masala (Fish in Roasted Tomato-Coconut Gravy)",
+  "Fish and Seafood"
+ ],
+ [
+  "oc-simple-fish-curry",
+  "Simple Fish Curry (One-Pot Tamarind Fish)",
+  "Fish and Seafood"
+ ],
+ [
+  "oc-eral-kulambu",
+  "Eral Kulambu (Shrimp in Tomato and Coconut Milk)",
+  "Fish and Seafood"
+ ],
+ [
+  "oc-eral-puli-kulambu",
+  "Eral Puli Kulambu (Spicy, Tart Shrimp Curry)",
+  "Fish and Seafood"
+ ],
+ [
+  "oc-shrimp-masala-fry",
+  "Shrimp Masala Fry",
+  "Fish and Seafood"
+ ],
+ [
+  "oc-meen-varuval",
+  "Meen Varuval (Pan-Fried Spiced Fish)",
+  "Fish and Seafood"
+ ],
+ [
+  "oc-fish-cutlets",
+  "Fish Cutlets (Spiced Fish and Potato Croquettes)",
+  "Fish and Seafood"
+ ],
+ [
+  "oc-bajji",
+  "Bajji (Vegetable Fritters)",
+  "Snacks"
+ ],
+ [
+  "oc-bonda",
+  "Bonda (Spiced Potato Fritters)",
+  "Snacks"
+ ],
+ [
+  "oc-uppu-cheedai",
+  "Uppu Cheedai (Crisp Rice-Flour Balls)",
+  "Snacks"
+ ],
+ [
+  "oc-quick-cheedai",
+  "Quick Cheedai (Semolina and Rice-Flour Balls)",
+  "Snacks"
+ ],
+ [
+  "oc-kara-boondi",
+  "Kara Boondi (Crisp Spiced Gram-Flour Pearls)",
+  "Snacks"
+ ],
+ [
+  "oc-kara-sev",
+  "Kara Sev (Spiced Gram-Flour Sticks)",
+  "Snacks"
+ ],
+ [
+  "oc-omapodi",
+  "Omapodi (Fine Gram-Flour Noodles)",
+  "Snacks"
+ ],
+ [
+  "oc-mixture",
+  "Mixture (Savoury Snack Mix)",
+  "Snacks"
+ ],
+ [
+  "oc-murukku",
+  "Murukku (Rice and Lentil Spirals)",
+  "Snacks"
+ ],
+ [
+  "oc-pakkoda",
+  "Pakkoda (Onion and Cashew Fritters)",
+  "Snacks"
+ ],
+ [
+  "oc-ribbon-pakkoda",
+  "Ribbon Pakkoda (Spiced Gram-Flour Ribbons)",
+  "Snacks"
+ ],
+ [
+  "oc-masala-vadai",
+  "Masala Vadai (Lentil Fritters with Onion)",
+  "Snacks"
+ ],
+ [
+  "oc-cabbage-vadai",
+  "Cabbage Vadai (Cabbage and Lentil Fritters)",
+  "Snacks"
+ ],
+ [
+  "oc-aval-vadai",
+  "Aval Vadai (Rice-Flake and Potato Patties)",
+  "Snacks"
+ ],
+ [
+  "oc-vegetable-samosas",
+  "Vegetable Samosas",
+  "Snacks"
+ ],
+ [
+  "oc-meat-samosas",
+  "Meat Samosas (with Egg-Roll Wrappers)",
+  "Snacks"
+ ],
+ [
+  "oc-vadagam",
+  "Vadagam (Sun-Dried Rice Crisps)",
+  "Snacks"
+ ],
+ [
+  "oc-payasam",
+  "Payasam (Vermicelli and Tapioca Pudding)",
+  "Desserts"
+ ],
+ [
+  "oc-carrot-payasam",
+  "Carrot Payasam (Carrot Milk Pudding)",
+  "Desserts"
+ ],
+ [
+  "oc-aval-payasam",
+  "Aval Payasam (Beaten-Rice Milk Pudding)",
+  "Desserts"
+ ],
+ [
+  "oc-sakkarai-pongal",
+  "Sakkarai Pongal (Sweet Rice and Moong Dhal)",
+  "Desserts"
+ ],
+ [
+  "oc-basundi",
+  "Basundi (Thickened Sweet Milk with Nuts)",
+  "Desserts"
+ ],
+ [
+  "oc-basundi-with-cream",
+  "Basundi with Cream (Reduced Half-and-Half Pudding)",
+  "Desserts"
+ ],
+ [
+  "oc-badam-kheer",
+  "Badam Kheer (Almond Milk Pudding)",
+  "Desserts"
+ ],
+ [
+  "oc-gulab-jamun",
+  "Gulab Jamun (Fried Milk Balls in Rose Syrup)",
+  "Desserts"
+ ],
+ [
+  "oc-rasagulla",
+  "Rasagulla (Cheese Balls in Syrup)",
+  "Desserts"
+ ],
+ [
+  "oc-rasamalai",
+  "Rasamalai (Baked Ricotta in Sweet Cream)",
+  "Desserts"
+ ],
+ [
+  "oc-ricotta-cheesecake",
+  "Ricotta Cheesecake (Quick Kalakand)",
+  "Desserts"
+ ],
+ [
+  "oc-ricotta-burfi",
+  "Ricotta Burfi (Milk Fudge with Coconut)",
+  "Desserts"
+ ],
+ [
+  "oc-milk-burfi",
+  "Milk Burfi (Milk Powder Fudge)",
+  "Desserts"
+ ],
+ [
+  "oc-almond-burfi",
+  "Almond Burfi (Badam Burfi)",
+  "Desserts"
+ ],
+ [
+  "oc-almond-burfi-with-almond-flour",
+  "Almond Burfi with Almond Flour (Quick Badam Burfi)",
+  "Desserts"
+ ],
+ [
+  "oc-cashew-burfi",
+  "Cashew Burfi (Kaju Burfi)",
+  "Desserts"
+ ],
+ [
+  "oc-flour-burfi",
+  "Flour Burfi (Maida or Besan Burfi)",
+  "Desserts"
+ ],
+ [
+  "oc-coconut-burfi",
+  "Coconut Burfi (Thengai Burfi)",
+  "Desserts"
+ ],
+ [
+  "oc-coconut-chocolate-burfi",
+  "Coconut Chocolate Burfi",
+  "Desserts"
+ ],
+ [
+  "oc-mysore-pak",
+  "Mysore Pak (Gram-Flour and Ghee Fudge)",
+  "Desserts"
+ ],
+ [
+  "oc-carrot-halva",
+  "Carrot Halva (Gajar Halwa)",
+  "Desserts"
+ ],
+ [
+  "oc-baked-carrot-halva",
+  "Baked Carrot Halva (for a Crowd)",
+  "Desserts"
+ ],
+ [
+  "oc-beet-halva",
+  "Beet Halva (Beetroot Halwa)",
+  "Desserts"
+ ],
+ [
+  "oc-cashew-halva",
+  "Cashew Halva (Kaju Halwa)",
+  "Desserts"
+ ],
+ [
+  "oc-wheat-halva",
+  "Wheat Halva (Godhumai Halwa)",
+  "Desserts"
+ ],
+ [
+  "oc-kesari",
+  "Kesari (Saffron-Colored Semolina Sweet)",
+  "Desserts"
+ ],
+ [
+  "oc-rava-laddu",
+  "Rava Laddu (Semolina Balls)",
+  "Desserts"
+ ],
+ [
+  "oc-boondi-laddu-sweet",
+  "Boondi Laddu Sweet (Sweet Boondi)",
+  "Desserts"
+ ],
+ [
+  "oc-badusha",
+  "Badusha (Glazed Flaky Pastries)",
+  "Desserts"
+ ],
+ [
+  "oc-jangiri",
+  "Jangiri (Urad Dhal Swirls in Syrup)",
+  "Desserts"
+ ],
+ [
+  "oc-jangiri-with-yeast",
+  "Jangiri with Yeast (Flour Jalebi)",
+  "Desserts"
+ ],
+ [
+  "oc-achu-murukku",
+  "Achu Murukku (Rose Cookies)",
+  "Desserts"
+ ],
+ [
+  "oc-poli",
+  "Poli (Sweet Lentil-Stuffed Flatbread)",
+  "Desserts"
+ ],
+ [
+  "oc-suhiyan",
+  "Suhiyan (Sweet Coconut Fritters)",
+  "Desserts"
+ ],
+ [
+  "oc-coconut-kisses",
+  "Coconut Kisses (Coconut Meringue Drops)",
+  "Desserts"
+ ],
+ [
+  "oc-custard-bread-pudding",
+  "Custard Bread Pudding (Spiced Egg Custard)",
+  "Desserts"
+ ],
+ [
+  "oc-new-orleans-bread-pudding",
+  "New Orleans Bread Pudding (with Lemon Sauce and Chantilly Cream)",
+  "Desserts"
+ ],
+ [
+  "oc-mango-fruit-punch",
+  "Mango Fruit Punch",
+  "Drinks"
+ ],
+ [
+  "oc-lime-sherbet-punch",
+  "Lime Sherbet Punch",
+  "Drinks"
+ ],
+ [
+  "oc-apple-cider-punch",
+  "Apple-Cider Punch (with Whiskey)",
+  "Drinks"
+ ],
+ [
+  "oc-moussaka",
+  "Moussaka (Baked Eggplant and Lamb)",
+  "From Other Kitchens"
+ ],
+ [
+  "oc-balsamic-chicken",
+  "Balsamic Chicken (Braised with Vegetables and Dried Fruit)",
+  "From Other Kitchens"
+ ],
+ [
+  "oc-hummus",
+  "Hummus (Chickpea and Tahini Dip)",
+  "From Other Kitchens"
+ ],
+ [
+  "oc-cauliflower-gratin",
+  "Cauliflower Gratin (with Tomato and Goat Cheese)",
+  "From Other Kitchens"
+ ],
+ [
+  "oc-spaghetti-squash-with-lemongrass-beef",
+  "Spaghetti Squash with Lemongrass Beef",
+  "From Other Kitchens"
+ ],
+ [
+  "oc-jambalaya",
+  "Jambalaya (Creole Rice with Shrimp, Chicken and Sausage)",
+  "From Other Kitchens"
+ ],
+ [
+  "oc-dosai-podi",
+  "Dosai Podi (Spice Powder for Idli and Dosai)",
+  "Seasonings"
+ ],
+ [
+  "oc-thengai-podi",
+  "Thengai Podi (Coconut Spice Powder)",
+  "Seasonings"
+ ],
+ [
+  "oc-paruppu-podi",
+  "Paruppu Podi (Lentil Powder for Rice)",
+  "Seasonings"
+ ],
+ [
+  "oc-creole-seasoning",
+  "Creole Seasoning",
+  "Seasonings"
+ ]
+]
