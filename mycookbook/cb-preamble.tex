@@ -47,6 +47,7 @@
 %************ SECTION 2B - ESTABLISH ALL FONTS TO BE USED **********************************
 \ifMakeCookbook
 	\setmainfont{Cardo}[   			% EB Garamond
+	Path=./fonts/,				% bundled in the repo (OFL-licensed, see fonts/OFL-Cardo.txt)
 	Extension=.ttf,
 	UprightFont=*-Regular,                  % this face includes small caps
 	ItalicFont=*-Italic,
@@ -71,6 +72,7 @@
 
 \ifMakeCookbook
 	\setsansfont{lato}[     		% Lato
+	Path=./fonts/,				% bundled in the repo (OFL-licensed, see fonts/OFL-Lato.txt)
 	Extension=.ttf,
 	UprightFont=*-regular,       		% \mdseries
 	ItalicFont=*-italic,
@@ -98,6 +100,7 @@
 \fi
 
 \newfontfamily\MyScriptFont{Mali}[	% Italianno script font
+Path=./fonts/,				% bundled in the repo (OFL-licensed, see fonts/OFL-Mali.txt)
 Extension=.ttf,
 UprightFont=*-Regular,			% This is the only face for this font
 Ligatures=TeX]                          % Otherwise, don't get -- converted to en dash, etc. Q 53413
